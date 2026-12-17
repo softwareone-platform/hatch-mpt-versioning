@@ -8,7 +8,7 @@ dynamic = ["version"]
 description = "Hatchling version source plugin for MPT git-describe based versioning."
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Proprietary" }
+license = "Apache-2.0"
 authors = [{ name = "SoftwareOne Marketplace Platform" }]
 dependencies = ["hatchling>=1.21.0"]
 classifiers = [
